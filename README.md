@@ -21,11 +21,4 @@ The work follows four stages:
 | `Project_Group03_extra_models.ipynb` | The weaker models (Naive Bayes, KNN, Decision Tree, Bagging, Gradient Boosting and model combination), kept separate because of their running time. |
 | `Project_Group03_extra_business_validation.ipynb` | Additional checks of the business rules and consistency of the historical purchases, complementing the exploratory analysis. |
 | `search_results/` | Saved results of the hyperparameter searches and nested cross-validations. A result is reused only if the data, splits, search space and code are unchanged; otherwise it is recomputed. |
-| `Project_Info/data/` | The data provided for the project: `train.csv`, `test.csv`, `clientes.csv` and `sample_submission.csv`. |
 | `Group03_submission.csv` | Predictions of the final model for the test set and submmited to Kaggle. |
-
-### How to run:
-
-1. Install the required packages: `pandas`, `numpy`, `scipy`, `scikit-learn`, `category_encoders`, `matplotlib`, `seaborn`, `joblib` and `tqdm`. The notebooks were run with Python 3.13.
-2. Keep `Project_Info/` either next to the notebooks or one folder above them; the notebooks look in both places.
-3. Run `Project_Group03.ipynb` first and then `Project_Group03_extra_models.ipynb`. Both use the shared `search_results/` folder. With `RUN_SEARCHES = False` (the default), saved searches are loaded instead of being run again.
